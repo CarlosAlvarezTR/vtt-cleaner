@@ -202,12 +202,12 @@ def main():
 
 
 if __name__ == "__main__":
-    with open("P02_transcript.vtt", encoding="utf-8") as f:
+    with open("P01_transcript.vtt", encoding="utf-8") as f:
         vtt = f.read()
 
     result = convert(vtt, drop_backchannels=True)
 
-    with open("P02_clean.txt", "w", encoding="utf-8") as f:
+    with open("P01_clean.txt", "w", encoding="utf-8") as f:
         f.write(result)
 
     print("✓ Done! Check P01_clean.txt")
