@@ -1,0 +1,14 @@
+# Transcript data (don't commit research data)
+*.vtt
+*.docx
+*_clean.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# PyCharm
+.idea/
